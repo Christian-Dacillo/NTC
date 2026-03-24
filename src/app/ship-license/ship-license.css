@@ -1,0 +1,96 @@
+.license-form {
+  width: 210mm;          /* A4 width */
+  min-height: 297mm;     /* A4 height */
+  margin: auto;
+  padding: 20px;
+  border: 1px solid black;   /* keep form border */
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+.license-header {
+  text-align: center;    /* center header block */
+  margin-bottom: 20px;
+}
+
+.button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 30px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+.btn-preview {
+  background: #4CAF50;
+  color: white;
+  border: none;       /* no border */
+  outline: none;      /* no focus outline */
+}
+
+.btn-preview:hover {
+  background: #45a049;
+}
+
+.btn-print {
+  background: #2196F3;
+  color: white;
+  border: none;       /* no border */
+  outline: none;
+}
+
+.btn-print:hover {
+  background: #1976D2;
+}
+
+/* Fixed blank line style */
+.fixed-line {
+  text-align: left;
+  font-size: 14px;
+  letter-spacing: 2px;   /* spacing makes underscores look like a line */
+  padding-left: 10px;
+}
+
+/* Label cell spacing */
+.label-cell {
+  font-weight: bold;
+  padding-right: 20px;   /* space between label and line */
+  text-align: right;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 10px;
+  width: 100%;
+}
+
+table, th, td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+/* Override for borderless, centered table */
+table.no-border, table.no-border td {
+    text-align: center;
+  border: none;
+  padding: 6px 12px;   /* tighter spacing */
+}
+
+.center-table {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media print {
+  .button-container {
+    display: none; /* Hide buttons when printing */
+  }
+  .license-form {
+    page-break-after: always;
+  }
+}
